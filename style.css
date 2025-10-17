@@ -1,0 +1,251 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #24f011, #764ba2);
+}
+
+.login-container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  padding: 40px 50px;
+  width: 350px;
+  text-align: center;
+  color: white;
+}
+
+.login-container h2 {
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background-color: #6c63ff;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-container button:hover {
+  background-color: #5848d6;
+}
+
+::placeholder {
+  color: #999;
+}
+
+
+
+/* ---------- DASHBOARD LAYOUT ---------- */
+.dashboard-wrapper {
+  display: flex;
+  height: 100vh;
+  background: #f6f9fc;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Sidebar (Left Panel) */
+.sidebar {
+  width: 280px;
+  background: linear-gradient(135deg, #4c8bf5, #6db3f2);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px;
+  box-shadow: 3px 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar-title {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.task-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.task-form input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+.add-btn, .logout-btn {
+  width: 90%;
+  margin-top: 10px;
+  padding: 10px 0;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-btn {
+  background: #fff;
+  color: #4c8bf5;
+}
+
+.add-btn:hover {
+  background: #dfe8ff;
+}
+
+.logout-btn {
+  background: #ff5555;
+  color: white;
+}
+
+.logout-btn:hover {
+  background: #e04848;
+}
+
+/* Main Section (Right Panel) */
+.main-content {
+  flex: 1;
+  padding: 25px 40px;
+  overflow-y: auto;
+}
+
+.top-bar {
+  margin-bottom: 20px;
+}
+
+.top-bar h1 {
+  font-size: 26px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.top-bar p {
+  color: #666;
+  font-size: 15px;
+}
+
+.task-section h2 {
+  font-size: 20px;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+/* Scrollable Task List */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.task-list li {
+  background: #fff;
+  margin-bottom: 12px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+
+.task-list li:hover {
+  transform: scale(1.02);
+}
+
+.task-list span {
+  flex: 1;
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+.task-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.complete-btn, .delete-btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.complete-btn {
+  background: #00b894;
+}
+
+.complete-btn:hover {
+  background: #019870;
+}
+
+.delete-btn {
+  background: #ff6b6b;
+}
+
+.delete-btn:hover {
+  background: #e64e4e;
+}
+
+/* Scrollbar Style */
+.task-list::-webkit-scrollbar {
+  width: 8px;
+}
+.task-list::-webkit-scrollbar-thumb {
+  background-color: #c1c1c1;
+  border-radius: 10px;
+}
+.task-list::-webkit-scrollbar-thumb:hover {
+  background-color: #a0a0a0;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .dashboard-wrapper {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+  .main-content {
+    padding: 20px;
+  }
+}

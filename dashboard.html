@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+
+<div class="dashboard-wrapper">
+
+  <!-- Left Sidebar -->
+  <aside class="sidebar">
+    <h2 class="sidebar-title">📋 Task Manager</h2>
+    <div class="task-form">
+      <input type="text" id="task" placeholder="Task Title">
+      <input type="number" id="marks" placeholder="Marks">
+      <input type="number" id="priority" placeholder="Priority (1-10)">
+      <input type="date" id="deadline">
+      <button onclick="addTask()" class="add-btn">➕ Add Task</button>
+      <button onclick="logout()" class="logout-btn">🚪 Logout</button>
+    </div>
+  </aside>
+
+  <!-- Right Content -->
+  <main class="main-content">
+    <header class="top-bar">
+      <h1>Welcome Student 👋</h1>
+      <p>Manage your daily study tasks efficiently</p>
+    </header>
+
+    <section class="task-section">
+      <h2>Pending Tasks</h2>
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+  </main>
+
+</div>
+
+</body>
+</html>
